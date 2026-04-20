@@ -95,7 +95,7 @@ function getOvmsPid(): number | null {
 function getWindowsHostIP(): string {
   try {
     // Get default gateway (typically the Windows host in WSL2)
-    const output = execSync("ip route show | grep default | awk '{print $3}'", { encoding: "utf8" }).trim()
+    const output = execSync("ip route show | grep default | awk '{print $3}'", { encoding: "utf8", stdio: "ignore" }).trim()
     if (output) {
       log("[ovms-plugin] detected Windows host IP:", output)
       return output
