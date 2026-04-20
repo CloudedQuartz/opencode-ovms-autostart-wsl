@@ -1,0 +1,12 @@
+{
+  "name": "ovms-plugin",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "./dist/index.js",
+  "exports": {
+    ".": "./dist/index.js"
+  },
+  "dependencies": {
+    "@opencode-ai/plugin": "~1.3.13"
+  }
+}
